@@ -1,0 +1,10 @@
+body { font-family: Arial; padding: 20px; }
+
+#results div {
+  background:#eee;padding:10px;margin:5px;cursor:pointer;
+}
+
+#popup {
+  display:none;position:fixed;top:30%;left:30%;
+  padding: 20px;background:white;border:2px solid black;
+}
